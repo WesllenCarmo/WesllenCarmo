@@ -2,7 +2,7 @@
 
 ---
 
-#### Front End Web Developer
+#### Front End Web Developer & English Teacher
 
 I am a Computer Networks Technician, whose course was integrated with High School, and a passionate and enthusiastic about technology, and a exchange student in Canada (2026). I am always trying to learn new things about technology and improve my work as a Front End Web Developer.
 
